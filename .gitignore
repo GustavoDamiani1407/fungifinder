@@ -1,0 +1,41 @@
+# Ignorar Bancos de Dados (MUITO GRANDES!)
+database/
+database_fungi/
+
+# Ignorar Resultados Gerados
+results/
+
+# Ignorar Dados Brutos Gerados ou Temporários
+data/*.fastq.gz
+data/*.zip
+# Nota: Estamos mantendo os .fna pois são a nossa "matéria-prima" essencial
+
+# Ignorar Arquivos de Ambiente Conda (se exportados)
+# environment.yml # Comente se você criar um
+# *.env
+# env/
+# venv/
+
+# Ignorar Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignorar Arquivos do Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Ignorar Arquivos de Configuração do VSCode
+.vscode/
+
+# Ignorar arquivos JSON do fastp (são resultados)
+*.json
+
+# Ignorar outros arquivos comuns
+*.log
+*.tmp
+*.swp
+
+# Ignorar arquivos de anotações pessoais
+*.txt
+*.docx
+
